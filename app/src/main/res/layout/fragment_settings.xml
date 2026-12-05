@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/layoutSettingsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="24dp">
+
+        <!-- Profile Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="14dp">
+
+            <RelativeLayout
+                android:id="@+id/layoutAvatarContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true">
+
+                <com.kroos.aistudymentor.ui.widget.AvatarWithFrameView
+                    android:id="@+id/avatarWithFrame"
+                    android:layout_width="163dp"
+                    android:layout_height="163dp"
+                    android:layout_marginTop="2dp" />
+
+                <ImageView
+                    android:id="@+id/btnEditAvatar"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_alignTop="@id/avatarWithFrame"
+                    android:layout_alignEnd="@id/avatarWithFrame"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_circle_avatar"
+                    android:backgroundTint="@color/white"
+                    android:contentDescription="Edit Avatar"
+                    android:elevation="4dp"
+                    android:padding="7dp"
+                    android:src="@drawable/ic_edit"
+                    android:visibility="gone"
+                    app:tint="@color/brand_blue" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/txtName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="AI Study Mentor"
+                android:textColor="@color/black"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Section 1: Personal Information -->
+        <LinearLayout
+            android:id="@+id/sectionPersonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="14dp">
+
+            <RelativeLayout
+                android:id="@+id/headerPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="12dp">
+
+                <ImageView
+                    android:id="@+id/iconPersonal"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_person"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:id="@+id/titlePersonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/iconPersonal"
+                    android:layout_marginStart="12dp"
+                    android:text="Personal Information"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/btnEditPersonal"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:contentDescription="Edit personal information"
+                    android:focusable="true"
+                    android:padding="2dp"
+                    android:src="@drawable/ic_edit"
+                    android:visibility="gone"
+                    app:tint="@color/brand_blue" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutPersonalContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="40dp"
+                android:paddingEnd="4dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/txtEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Email: student@aistudy.com"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/txtDob"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Date of Birth: Not provided"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/txtPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Phone Number: Not provided"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/txtBio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Bio: Not provided"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Section 2: Learning Profile -->
+        <LinearLayout
+            android:id="@+id/sectionLearning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="4dp">
+
+            <RelativeLayout
+                android:id="@+id/headerLearning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="12dp">
+
+                <ImageView
+                    android:id="@+id/iconLearning"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_school"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:id="@+id/titleLearning"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/iconLearning"
+                    android:layout_marginStart="12dp"
+                    android:text="Learning Profile"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/btnEditLearning"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:contentDescription="Edit learning profile"
+                    android:focusable="true"
+                    android:padding="2dp"
+                    android:src="@drawable/ic_edit"
+                    android:visibility="gone"
+                    app:tint="@color/brand_blue" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutLearningContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="40dp"
+                android:paddingEnd="4dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/txtLevel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Education Level: High School"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/txtStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Explanation Style: Step-by-step"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/txtSubjects"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Favorite Subjects: Math, Physics, Chemistry"
+                    android:textColor="@color/ink"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Section 3: Notification Settings -->
+        <LinearLayout
+            android:id="@+id/sectionNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="4dp">
+
+            <RelativeLayout
+                android:id="@+id/headerNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="12dp">
+
+                <ImageView
+                    android:id="@+id/iconNotifications"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_notifications"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:id="@+id/titleNotifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/iconNotifications"
+                    android:layout_marginStart="12dp"
+                    android:text="Notification Settings"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutNotificationsContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="40dp"
+                android:paddingEnd="4dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchStudyReminders"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Study Reminders"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:thumbIcon="@drawable/selector_switch_thumb_icon"
+                    app:thumbIconTint="@color/selector_switch_thumb_icon_tint"
+                    app:thumbTint="@color/selector_switch_thumb_tint"
+                    app:trackTint="@color/selector_switch_track_tint" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchMotivation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Motivational Messages"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:thumbIcon="@drawable/selector_switch_thumb_icon"
+                    app:thumbIconTint="@color/selector_switch_thumb_icon_tint"
+                    app:thumbTint="@color/selector_switch_thumb_tint"
+                    app:trackTint="@color/selector_switch_track_tint" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchWeeklySummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Weekly Learning Summary"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:thumbIcon="@drawable/selector_switch_thumb_icon"
+                    app:thumbIconTint="@color/selector_switch_thumb_icon_tint"
+                    app:thumbTint="@color/selector_switch_thumb_tint"
+                    app:trackTint="@color/selector_switch_track_tint" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchLevelUp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Avatar Frame Unlocks"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:thumbIcon="@drawable/selector_switch_thumb_icon"
+                    app:thumbIconTint="@color/selector_switch_thumb_icon_tint"
+                    app:thumbTint="@color/selector_switch_thumb_tint"
+                    app:trackTint="@color/selector_switch_track_tint" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Section 4: User Guide -->
+        <LinearLayout
+            android:id="@+id/sectionGuide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="4dp">
+
+            <RelativeLayout
+                android:id="@+id/headerGuide"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="12dp">
+
+                <ImageView
+                    android:id="@+id/iconGuide"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_book"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:id="@+id/titleGuide"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/iconGuide"
+                    android:layout_marginStart="12dp"
+                    android:text="User Guide"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutGuideContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="40dp"
+                android:paddingEnd="4dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone">
+
+                <!-- Section 1: Introduction -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1. Introduction to AI Study Mentor"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="AI Study Mentor is an intelligent learning assistant designed to answer questions and help students review study topics effectively. Powered by advanced AI technology, it provides step-by-step solutions, personalized practice quizzes, and daily progress tracking."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 2: Ask AI -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="2. Ask AI (Ask Questions &amp; Attach Homework Photos)"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Easily send study questions and get instant solutions:\n• Type or attach photos: Enter your question or tap (+) to pick a homework image from your gallery.\n• Preview &amp; remove photo: Check the attached image or remove it before sending.\n• Get tutor-style answers: AI automatically categorizes subjects, analyzes the prompt, and presents solutions with steps, formulas, key takeaways, and common mistakes.\n• View &amp; interact: Fast caching ensures repeated questions are answered instantly from memory."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 3: Learning History -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="3. Learning History"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Every question you send is automatically saved in History:\n• Review solutions: Revisit past questions and detailed AI answers anytime.\n• Search &amp; subject filter: Search keywords or filter questions by subjects like Math, Physics, Chemistry, Biology, Programming, etc.\n• Bookmark key items: Tap the star icon to bookmark important questions for quick review."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 4: AI Quiz Practice -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="4. AI Quiz Practice"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Generate intelligent practice quizzes based on your study history:\n• Select source questions: Pick past questions as the basis for AI practice generation.\n• Customize difficulty &amp; types: Choose Easy, Medium, or Hard difficulty and question types like Multiple Choice, Short Answer, or Fill in the Blank.\n• Set question count &amp; view results: Select 1 to 20 questions, take the quiz, and receive immediate scoring with detailed explanations."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 5: Learning Progress -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="5. Learning Progress"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Track your overall learning journey and experience points:\n• Experience Points (XP) &amp; Levels: Earn XP by asking questions, reviewing answers, or completing quizzes to level up from Level 1 to Level 10 and unlock exclusive avatar frames.\n• Subject statistics: View accuracy rates, questions asked, practice sessions, and correct/incorrect counts per subject.\n• AI Insights: Receive automated feedback and recommendations from AI to strengthen weak areas."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 6: Notifications -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="6. Notifications &amp; Reminders"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="System notifications help maintain a steady study habit:\n• Study reminders: Get suggestions to review old questions.\n• Motivation: Receive daily inspiring study messages.\n• Weekly summary: View weekly study reports and earned XP totals.\n• Level-up alerts: Celebrate when unlocking new learning levels.\n• Manage notifications: Filter Read/Unread or mark all as read quickly."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 7: Personal Profile -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="7. Personal Profile &amp; Settings"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Manage account information and customize your AI study experience:\n• Personal info: View and update full name, date of birth, phone number, bio, and avatar.\n• Learning profile: Select education level (Middle School, High School, University), explanation style (Concise, Step-by-step, Detailed), and favorite subjects."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Section 5: Log Out -->
+        <RelativeLayout
+            android:id="@+id/headerLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="4dp"
+            android:paddingVertical="12dp">
+
+            <ImageView
+                android:id="@+id/iconLogout"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_logout"
+                app:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/titleLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toEndOf="@id/iconLogout"
+                android:layout_marginStart="12dp"
+                android:text="Log Out"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+    </LinearLayout>
+</ScrollView>

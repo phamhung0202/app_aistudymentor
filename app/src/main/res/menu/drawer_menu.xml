@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Group 1: Study Activities -->
+    <item android:title="Study Activities">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/askFragment"
+                    android:icon="@drawable/ic_ask"
+                    android:title="Ask AI" />
+                <item
+                    android:id="@+id/historyFragment"
+                    android:icon="@drawable/ic_history"
+                    android:title="History" />
+                <item
+                    android:id="@+id/dashboardFragment"
+                    android:icon="@drawable/ic_chart"
+                    android:title="Progress" />
+            </group>
+        </menu>
+    </item>
+
+    <!-- Group 2: Account -->
+    <item android:title="Account">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/profileFragment"
+                    android:icon="@drawable/ic_person"
+                    android:title="Personal Profile" />
+            </group>
+        </menu>
+    </item>
+
+    <!-- Group 3: Support -->
+    <item android:title="Support">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/helpFragment"
+                    android:icon="@drawable/ic_help"
+                    android:title="User Guide" />
+            </group>
+        </menu>
+    </item>
+
+    <!-- Logout -->
+    <group android:id="@+id/groupLogout">
+        <item
+            android:id="@+id/logoutItem"
+            android:icon="@drawable/ic_logout"
+            android:title="Log Out"
+            android:checkable="false" />
+    </group>
+</menu>

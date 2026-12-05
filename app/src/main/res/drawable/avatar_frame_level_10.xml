@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Legendary Golden Aura Double Ring (Level 10: Huyền thoại) -->
+    <path
+        android:pathData="M 60 1 A 59 59 0 1 1 59.99 1 Z"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 5 A 55 55 0 1 1 59.99 5 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 9 A 51 51 0 1 1 59.99 9 Z"
+        android:strokeColor="#FFF176"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 12 A 48 48 0 1 1 59.99 12 Z"
+        android:strokeColor="#FF3D00"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"/>
+
+    <!-- Radiant Phoenix Crown & Starburst Top Crest -->
+    <path
+        android:pathData="M 60 0 L 74 6 L 90 0 L 82 14 L 92 12 L 80 20 L 60 22 L 40 20 L 28 12 L 38 14 L 30 0 L 46 6 Z"
+        android:fillColor="#FFD700"/>
+    <path
+        android:pathData="M 60 2 L 69 9 L 60 18 L 51 9 Z"
+        android:fillColor="#DD2C00"/>
+    <path
+        android:pathData="M 60 4 L 65 9 L 60 14 L 55 9 Z"
+        android:fillColor="#FFFDE7"/>
+
+    <!-- Bottom Phoenix Wings Crest -->
+    <path
+        android:pathData="M 60 120 L 74 114 L 90 120 L 82 106 L 92 108 L 80 100 L 60 98 L 40 100 L 28 108 L 38 106 L 30 120 L 46 114 Z"
+        android:fillColor="#FFD700"/>
+    <path
+        android:pathData="M 60 118 L 69 111 L 60 102 L 51 111 Z"
+        android:fillColor="#DD2C00"/>
+    <path
+        android:pathData="M 60 116 L 65 111 L 60 106 L 55 111 Z"
+        android:fillColor="#FFFDE7"/>
+
+    <!-- 4 Side Glowing Starburst Ornaments -->
+    <path android:pathData="M 120 60 L 108 68 L 100 60 L 108 52 Z" android:fillColor="#FF6D00"/>
+    <path android:pathData="M 116 60 L 108 64 L 104 60 L 108 56 Z" android:fillColor="#FFFDE7"/>
+
+    <path android:pathData="M 0 60 L 12 68 L 20 60 L 12 52 Z" android:fillColor="#FF6D00"/>
+    <path android:pathData="M 4 60 L 12 64 L 16 60 L 12 56 Z" android:fillColor="#FFFDE7"/>
+</vector>
+

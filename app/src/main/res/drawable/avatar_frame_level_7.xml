@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Platinum & Purple Radiant Ring (Level 7: Bậc thầy) -->
+    <path
+        android:pathData="M 60 2 A 58 58 0 1 1 59.99 2 Z"
+        android:strokeColor="#7E57C2"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 6 A 54 54 0 1 1 59.99 6 Z"
+        android:strokeColor="#E5E4E2"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#B39DDB"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+
+    <!-- Radiant Starburst Crest (Top & Bottom) -->
+    <path
+        android:pathData="M 60 0 L 66 8 L 76 2 L 70 12 L 80 12 L 68 18 L 52 18 L 40 12 L 50 12 L 44 2 L 54 8 Z"
+        android:fillColor="#7E57C2"/>
+    <path
+        android:pathData="M 60 3 L 64 8 L 60 14 L 56 8 Z"
+        android:fillColor="#E0F7FA"/>
+
+    <path
+        android:pathData="M 60 120 L 66 112 L 76 118 L 70 108 L 80 108 L 68 102 L 52 102 L 40 108 L 50 108 L 44 118 L 54 112 Z"
+        android:fillColor="#7E57C2"/>
+    <path
+        android:pathData="M 60 117 L 64 112 L 60 106 L 56 112 Z"
+        android:fillColor="#E0F7FA"/>
+</vector>
+

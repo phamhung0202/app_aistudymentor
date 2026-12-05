@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer Bronze Ring (Level 2: Tập sự) -->
+    <path
+        android:pathData="M 60 4 A 56 56 0 1 1 59.99 4 Z"
+        android:strokeColor="#8B4513"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 7 A 53 53 0 1 1 59.99 7 Z"
+        android:strokeColor="#CD7F32"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#D7CCC8"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"/>
+
+    <!-- Bronze Studs at Cardinal Points -->
+    <path
+        android:pathData="M 60 2 L 64 6 L 60 10 L 56 6 Z"
+        android:fillColor="#CD7F32"/>
+    <path
+        android:pathData="M 118 60 L 114 64 L 110 60 L 114 56 Z"
+        android:fillColor="#CD7F32"/>
+    <path
+        android:pathData="M 60 118 L 64 114 L 60 110 L 56 114 Z"
+        android:fillColor="#CD7F32"/>
+    <path
+        android:pathData="M 2 60 L 6 64 L 10 60 L 6 56 Z"
+        android:fillColor="#CD7F32"/>
+</vector>
+

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/askFragment">
+
+    <fragment
+        android:id="@+id/askFragment"
+        android:name="com.kroos.aistudymentor.ui.ask.AskFragment"
+        android:label="Ask AI" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.kroos.aistudymentor.ui.history.HistoryFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.kroos.aistudymentor.ui.quiz.QuizFragment"
+        android:label="Quiz" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.kroos.aistudymentor.ui.dashboard.DashboardFragment"
+        android:label="Progress" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.kroos.aistudymentor.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.kroos.aistudymentor.ui.profile.ProfileFragment"
+        android:label="Personal Profile" />
+
+    <fragment
+        android:id="@+id/helpFragment"
+        android:name="com.kroos.aistudymentor.ui.help.HelpFragment"
+        android:label="User Guide" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.kroos.aistudymentor.ui.notification.NotificationFragment"
+        android:label="Notifications" />
+</navigation>

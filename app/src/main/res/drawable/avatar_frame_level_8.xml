@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Diamond Crystal Faceted Outer Frame (Level 8: Đại cao thủ) -->
+    <path
+        android:pathData="M 60 2 A 58 58 0 1 1 59.99 2 Z"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 6 A 54 54 0 1 1 59.99 6 Z"
+        android:strokeColor="#AA00FF"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+
+    <!-- Sharp Diamond Faceted Corner Spikes (8-point crystal) -->
+    <path android:pathData="M 60 0 L 67 10 L 60 16 L 53 10 Z" android:fillColor="#00B0FF"/>
+    <path android:pathData="M 60 2 L 64 9 L 60 13 L 56 9 Z" android:fillColor="#E0F7FA"/>
+
+    <path android:pathData="M 120 60 L 110 67 L 104 60 L 110 53 Z" android:fillColor="#00B0FF"/>
+    <path android:pathData="M 118 60 L 111 64 L 107 60 L 111 56 Z" android:fillColor="#E0F7FA"/>
+
+    <path android:pathData="M 60 120 L 67 110 L 60 104 L 53 110 Z" android:fillColor="#00B0FF"/>
+    <path android:pathData="M 60 118 L 64 111 L 60 107 L 56 111 Z" android:fillColor="#E0F7FA"/>
+
+    <path android:pathData="M 0 60 L 10 67 L 16 60 L 10 53 Z" android:fillColor="#00B0FF"/>
+    <path android:pathData="M 2 60 L 9 64 L 13 60 L 9 56 Z" android:fillColor="#E0F7FA"/>
+
+    <path android:pathData="M 18 18 L 26 22 L 22 26 L 14 22 Z" android:fillColor="#E040FB"/>
+    <path android:pathData="M 102 18 L 106 22 L 98 26 L 94 22 Z" android:fillColor="#E040FB"/>
+    <path android:pathData="M 18 102 L 14 98 L 22 94 L 26 98 Z" android:fillColor="#E040FB"/>
+    <path android:pathData="M 102 102 L 94 98 L 98 94 L 106 98 Z" android:fillColor="#E040FB"/>
+</vector>
+

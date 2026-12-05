@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer Beginner Ring (Level 1: Người mới) -->
+    <path
+        android:pathData="M 60 6 A 54 54 0 1 1 59.99 6 Z"
+        android:strokeColor="#78909C"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"/>
+
+    <!-- Subtle corner dots -->
+    <path
+        android:pathData="M 60 4 A 2 2 0 1 1 59.99 4 Z"
+        android:fillColor="#2196F3"/>
+    <path
+        android:pathData="M 116 60 A 2 2 0 1 1 115.99 60 Z"
+        android:fillColor="#2196F3"/>
+    <path
+        android:pathData="M 60 116 A 2 2 0 1 1 59.99 116 Z"
+        android:fillColor="#2196F3"/>
+    <path
+        android:pathData="M 4 60 A 2 2 0 1 1 3.99 60 Z"
+        android:fillColor="#2196F3"/>
+</vector>
+

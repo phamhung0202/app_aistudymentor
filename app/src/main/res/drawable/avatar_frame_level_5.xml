@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Gold Ring (Level 5: Chuyên gia) -->
+    <path
+        android:pathData="M 60 4 A 56 56 0 1 1 59.99 4 Z"
+        android:strokeColor="#FF8F00"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 7 A 53 53 0 1 1 59.99 7 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#FFF59D"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"/>
+
+    <!-- Gold Crown Ornaments on Top -->
+    <path
+        android:pathData="M 60 0 L 66 10 L 74 2 L 68 14 L 52 14 L 46 2 L 54 10 Z"
+        android:fillColor="#FFC107"/>
+    <path
+        android:pathData="M 60 4 L 63 9 L 60 12 L 57 9 Z"
+        android:fillColor="#FFF8E1"/>
+
+    <!-- Side Jewels -->
+    <path android:pathData="M 120 60 L 110 65 L 110 55 Z" android:fillColor="#FF8F00"/>
+    <path android:pathData="M 0 60 L 10 65 L 10 55 Z" android:fillColor="#FF8F00"/>
+    <path android:pathData="M 60 120 L 65 110 L 55 110 Z" android:fillColor="#FF8F00"/>
+</vector>
+

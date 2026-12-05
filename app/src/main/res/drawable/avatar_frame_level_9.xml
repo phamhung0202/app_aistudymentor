@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Premium Crimson Crystal & Gold Winged Frame (Level 9: Thách đấu) -->
+    <path
+        android:pathData="M 60 2 A 58 58 0 1 1 59.99 2 Z"
+        android:strokeColor="#D50000"
+        android:strokeWidth="6"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 6 A 54 54 0 1 1 59.99 6 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#FFEA00"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"/>
+
+    <!-- Winged Flame Crown Top Crest -->
+    <path
+        android:pathData="M 60 0 L 72 6 L 86 2 L 78 14 L 68 18 L 52 18 L 42 14 L 34 2 L 48 6 Z"
+        android:fillColor="#FF1744"/>
+    <path
+        android:pathData="M 60 2 L 68 8 L 60 16 L 52 8 Z"
+        android:fillColor="#FFEA00"/>
+    <path
+        android:pathData="M 60 5 L 64 10 L 60 14 L 56 10 Z"
+        android:fillColor="#FFF8E1"/>
+
+    <!-- Winged Bottom Crest -->
+    <path
+        android:pathData="M 60 120 L 72 114 L 86 118 L 78 106 L 68 102 L 52 102 L 42 106 L 34 118 L 48 114 Z"
+        android:fillColor="#FF1744"/>
+    <path
+        android:pathData="M 60 118 L 68 112 L 60 104 L 52 112 Z"
+        android:fillColor="#FFEA00"/>
+
+    <!-- Side Crimson Gems -->
+    <path android:pathData="M 120 60 L 108 68 L 102 60 L 108 52 Z" android:fillColor="#D50000"/>
+    <path android:pathData="M 116 60 L 108 64 L 104 60 L 108 56 Z" android:fillColor="#FFD700"/>
+    <path android:pathData="M 0 60 L 12 68 L 18 60 L 12 52 Z" android:fillColor="#D50000"/>
+    <path android:pathData="M 4 60 L 12 64 L 16 60 L 12 56 Z" android:fillColor="#FFD700"/>
+</vector>
+

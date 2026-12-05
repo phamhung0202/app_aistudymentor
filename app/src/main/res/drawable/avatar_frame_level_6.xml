@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Gold & Sapphire Outer Ring (Level 6: Cao thủ) -->
+    <path
+        android:pathData="M 60 3 A 57 57 0 1 1 59.99 3 Z"
+        android:strokeColor="#FF8F00"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 7 A 53 53 0 1 1 59.99 7 Z"
+        android:strokeColor="#1565C0"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+
+    <!-- Winged Shield Crown Top Crest -->
+    <path
+        android:pathData="M 60 0 L 70 8 L 82 4 L 74 16 L 46 16 L 38 4 L 50 8 Z"
+        android:fillColor="#FFA000"/>
+    <path
+        android:pathData="M 60 4 L 66 10 L 60 16 L 54 10 Z"
+        android:fillColor="#1565C0"/>
+    <path
+        android:pathData="M 60 6 L 63 10 L 60 14 L 57 10 Z"
+        android:fillColor="#FFECB3"/>
+
+    <!-- Bottom Winged Shield Accent -->
+    <path
+        android:pathData="M 60 120 L 70 112 L 82 116 L 74 104 L 46 104 L 38 116 L 50 112 Z"
+        android:fillColor="#FFA000"/>
+    <path
+        android:pathData="M 60 116 L 66 110 L 60 104 L 54 110 Z"
+        android:fillColor="#1565C0"/>
+</vector>
+

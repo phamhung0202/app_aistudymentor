@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Blue Palette -->
+    <color name="brand">#1E88E5</color>
+    <color name="brand_blue">#1565C0</color>
+    <color name="brand_blue_dark">#0D47A1</color>
+    <color name="brand_blue_light">#E3F2FD</color>
+    <color name="brand_blue_accent">#29B6F6</color>
+    <color name="brand_dark">#1565C0</color>
+
+    <color name="lavender">#E8F1FF</color>
+    <color name="teal">#0288D1</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="bg">#FFFFFF</color>
+    <color name="card_bg">#F8F9FA</color>
+    <color name="card_surface_blue">#F0F4F8</color>
+    <color name="surface_secondary">#ECEFF3</color>
+    <color name="input_bg">#F8F9FB</color>
+    <color name="divider">#E0E3E8</color>
+
+    <!-- Text & Icon Colors -->
+    <color name="ink">#000000</color>
+    <color name="black">#000000</color>
+    <color name="muted">#555555</color>
+    <color name="text_tertiary">#757575</color>
+    <color name="text_disabled">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Quiz Feedback -->
+    <color name="right_bg">#E4F3EC</color>
+    <color name="wrong_bg">#FBECEB</color>
+
+    <!-- Gradient Colors -->
+    <color name="blue_gradient_start">#0D47A1</color>
+    <color name="blue_gradient_center">#1565C0</color>
+    <color name="blue_gradient_end">#1E88E5</color>
+</resources>
+

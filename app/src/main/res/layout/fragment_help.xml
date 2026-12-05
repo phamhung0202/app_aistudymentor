@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <!-- Top Header Bar with Back Arrow -->
+    <RelativeLayout
+        android:id="@+id/layoutHelpHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp">
+
+        <ImageButton
+            android:id="@+id/btnBackHelp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="8dp"
+            android:layout_toEndOf="@id/btnBackHelp"
+            android:text="AI Study Mentor User Guide"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="90dp">
+
+            <!-- Top Header Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card_gradient"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="Maximize Your Learning Potential with AI"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:gravity="center"
+                        android:text="Ask questions, practice quizzes, and track progress effortlessly"
+                        android:textColor="#E3F2FD"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Document-Style Instructional Content -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <!-- Section 1: Introduction -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1. Introduction to AI Study Mentor"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="AI Study Mentor is an intelligent learning assistant designed to answer questions and help students review study topics effectively. Powered by advanced AI technology, it provides step-by-step solutions, personalized practice quizzes, and daily progress tracking."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 2: Ask AI -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="2. Ask AI (Ask Questions &amp; Attach Homework Photos)"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="Easily send study questions and get instant solutions:\n• Type or attach photos: Enter your question or tap (+) to pick a homework image from your gallery.\n• Preview &amp; remove photo: Check the attached image or remove it before sending.\n• Get tutor-style answers: AI automatically categorizes subjects, analyzes the prompt, and presents solutions with steps, formulas, key takeaways, and common mistakes.\n• View &amp; interact: Fast caching ensures repeated questions are answered instantly from memory."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 3: Learning History -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="3. Learning History"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="Every question you send is automatically saved in History:\n• Review solutions: Revisit past questions and detailed AI answers anytime.\n• Search &amp; subject filter: Search keywords or filter questions by subjects like Math, Physics, Chemistry, Biology, Programming, etc.\n• Bookmark key items: Tap the star icon to bookmark important questions for quick review."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 4: AI Quiz Practice -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="4. AI Quiz Practice"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="Generate intelligent practice quizzes based on your study history:\n• Select source questions: Pick past questions as the basis for AI practice generation.\n• Customize difficulty &amp; types: Choose Easy, Medium, or Hard difficulty and question types like Multiple Choice, Short Answer, or Fill in the Blank.\n• Set question count &amp; view results: Select 1 to 20 questions, take the quiz, and receive immediate scoring with detailed explanations."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 5: Learning Progress -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="5. Learning Progress"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="Track your overall learning journey and experience points:\n• Experience Points (XP) &amp; Levels: Earn XP by asking questions, reviewing answers, or completing quizzes to level up from Level 1 to Level 10 and unlock exclusive avatar frames.\n• Subject statistics: View accuracy rates, questions asked, practice sessions, and correct/incorrect counts per subject.\n• AI Insights: Receive automated feedback and recommendations from AI to strengthen weak areas."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 6: Notifications -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="6. Notifications &amp; Reminders"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="System notifications help maintain a steady study habit:\n• Study reminders: Get suggestions to review old questions.\n• Motivation: Receive daily inspiring study messages.\n• Weekly summary: View weekly study reports and earned XP totals.\n• Level-up alerts: Celebrate when unlocking new learning levels.\n• Manage notifications: Filter Read/Unread or mark all as read quickly."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+                <!-- Section 7: Personal Profile -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="7. Personal Profile &amp; Settings"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text="Manage account information and customize your AI study experience:\n• Personal info: View and update full name, date of birth, phone number, bio, and avatar.\n• Learning profile: Select education level (Middle School, High School, University), explanation style (Concise, Step-by-step, Detailed), and favorite subjects."
+                    android:textColor="@color/ink"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

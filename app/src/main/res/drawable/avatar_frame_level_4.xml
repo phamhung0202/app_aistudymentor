@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Refined Silver and Blue Ornate Ring (Level 4: Học giả) -->
+    <path
+        android:pathData="M 60 4 A 56 56 0 1 1 59.99 4 Z"
+        android:strokeColor="#1976D2"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 7 A 53 53 0 1 1 59.99 7 Z"
+        android:strokeColor="#90CAF9"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+
+    <path
+        android:pathData="M 60 10 A 50 50 0 1 1 59.99 10 Z"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"/>
+
+    <!-- Top Academic Book Crest Ornaments -->
+    <path
+        android:pathData="M 60 0 L 68 8 L 60 14 L 52 8 Z"
+        android:fillColor="#1565C0"/>
+    <path
+        android:pathData="M 60 2 L 65 7 L 60 11 L 55 7 Z"
+        android:fillColor="#90CAF9"/>
+
+    <!-- Corner Accents at 45, 135, 225, 315 deg -->
+    <path android:pathData="M 21 21 L 25 15 L 15 25 Z" android:fillColor="#1976D2"/>
+    <path android:pathData="M 99 21 L 105 25 L 95 15 Z" android:fillColor="#1976D2"/>
+    <path android:pathData="M 21 99 L 15 95 L 25 105 Z" android:fillColor="#1976D2"/>
+    <path android:pathData="M 99 99 L 95 105 L 105 95 Z" android:fillColor="#1976D2"/>
+</vector>
+
